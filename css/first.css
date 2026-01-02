@@ -1,0 +1,20 @@
+#title{
+   
+    color: grey;
+    border: 5px solid grey;
+    padding: 2px;
+    margin: 5px;
+}
+#blog{
+    background-color: sandybrown;
+    color: black;
+    border: 10px solid grey;
+    margin: 5px;
+    padding: 3px;
+}
+.list{
+    border: 15px solid yellowgreen;
+    padding: 15px 25px;
+    margin: 10px;
+    color: blue;
+}

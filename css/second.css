@@ -1,0 +1,33 @@
+#title{
+    background-color: aqua;
+    border: 5px solid black;
+    padding: 20px;
+    text-align: center;
+}
+#header{
+    width: 200px;
+    height: auto;
+    background-color: aquamarine;
+    box-shadow: 15px 15px 10px;
+    background-image: url(photo.jpg);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 200px;
+    ;
+}
+*{
+   
+    margin: 20px;
+    border: 20px solid grey;
+    border-radius: 20px;
+    text-align: justify;
+    padding: 25px;
+    box-shadow: 10px
+}
+.details{
+    height: auto;
+    width: auto;
+    background-color: grey;
+    box-shadow: 15px 15px 10px;
+    border: 5px solid aqua;
+}
